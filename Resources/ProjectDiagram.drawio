@@ -1,0 +1,85 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="DONLVEMh3TTCg5RwZDM8">
+    <mxGraphModel dx="860" dy="529" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="mq8VVIAdkplOl7o9itb0-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="370" width="190" x="70" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-2" parent="1" style="html=1;verticalLabelPosition=bottom;align=center;labelBackgroundColor=#ffffff;verticalAlign=top;strokeWidth=2;strokeColor=light-dark(#0080F0,#FF8000);shadow=0;dashed=0;shape=mxgraph.ios7.icons.data;" value="" vertex="1">
+          <mxGeometry height="139.1" width="110" x="110" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-3" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=light-dark(#FFFFFF,#FF8000);align=center;verticalAlign=middle;rounded=0;opacity=50;opacityGroup=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;DataWarehouse&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="70" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-4" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 21px;&quot;&gt;&quot;data_jobs&quot;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="110" x="110" y="297" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=light-dark(transparent,#000000);fillColor=none;align=center;verticalAlign=middle;rounded=0;opacity=20;opacityGroup=1;" value="&lt;span style=&quot;font-size: 21px;&quot;&gt;MotherDuck&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50.9" width="140" x="95" y="204.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;duckdb - OLAP Engine&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="170" x="80" y="390" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="370" width="190" x="350" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=light-dark(#FFFFFF,#66B2FF);align=center;verticalAlign=middle;rounded=0;opacity=50;opacityGroup=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;SQL Analytics&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="350" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-9" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.sql_reporting;" value="" vertex="1">
+          <mxGeometry height="80" width="75" x="407.5" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-10" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.sql_reporting;" value="" vertex="1">
+          <mxGeometry height="80" width="75" x="407.5" y="263" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-11" parent="1" style="verticalLabelPosition=bottom;html=1;verticalAlign=top;align=center;strokeColor=none;fillColor=#00BEF2;shape=mxgraph.azure.sql_reporting;" value="" vertex="1">
+          <mxGeometry height="80" width="75" x="407.5" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;01_Top_Demanded_Skills.sql&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="350" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;02_Top_Paying_Skills.sql&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="350" y="339.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;03_optimal_skills.sql&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="350" y="449.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-17" edge="1" parent="1" source="mq8VVIAdkplOl7o9itb0-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.033;entryY=0.638;entryDx=0;entryDy=0;entryPerimeter=0;" target="mq8VVIAdkplOl7o9itb0-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-16" edge="1" parent="1" source="mq8VVIAdkplOl7o9itb0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="mq8VVIAdkplOl7o9itb0-9">
+          <mxGeometry relative="1" x="-0.0005" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-15" edge="1" parent="1" source="mq8VVIAdkplOl7o9itb0-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=-0.007;entryY=0.675;entryDx=0;entryDy=0;entryPerimeter=0;jumpSize=11;startSize=7;" target="mq8VVIAdkplOl7o9itb0-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="370" width="190" x="610" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=light-dark(#FFFFFF,#CC00CC);align=center;verticalAlign=middle;rounded=0;opacity=50;opacityGroup=1;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;Data Insights&lt;/font&gt;" vertex="1">
+          <mxGeometry height="60" width="190" x="610" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-21" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.analytics;" value="" vertex="1">
+          <mxGeometry height="88" width="88" x="661" y="136" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;Know Most Demanded skills&lt;/font&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="610" y="212.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-23" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.analytics;" value="" vertex="1">
+          <mxGeometry height="88" width="88" x="661" y="251.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-25" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Know Highest Paying Skills&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="610" y="329.1" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-26" parent="1" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#8C4FFF;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.analytics;" value="" vertex="1">
+          <mxGeometry height="88" width="88" x="660" y="371.45" as="geometry" />
+        </mxCell>
+        <mxCell id="mq8VVIAdkplOl7o9itb0-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Know Optimal Skills&lt;/span&gt;" vertex="1">
+          <mxGeometry height="50.9" width="190" x="610" y="449.1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
