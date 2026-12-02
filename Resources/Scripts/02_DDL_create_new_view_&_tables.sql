@@ -39,13 +39,5 @@ SELECT
 FROM staging.job_posts_flat AS jpf
 INNER JOIN staging.priority_roles AS pr
 ON jpf.job_title_short = pr.role_name
-WHERE pr.priority_lvl = 1
+WHERE pr.priority_lvl = 1 AND  YEAR(jpf.job_posted_date) >= 2024
 );
-
-/*
-SELECT 
-    job_title_short,
-    COUNT(*) AS Number_of_jobs_per_title
-FROM main.priority_roles_flat_view
-GROUP BY job_title_short;
-*/
