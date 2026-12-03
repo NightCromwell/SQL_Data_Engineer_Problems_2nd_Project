@@ -4,11 +4,11 @@
     -- read. (file name) could be used to know if your script is reusable and doesn't generate any errors. 
 */
 
-USE data_jobs;
+--USE data_jobs;
 
-DROP DATABASE IF EXISTS jobs_mart;
+--DROP DATABASE IF EXISTS jobs_mart;
 
-CREATE DATABASE IF NOT EXISTS jobs_mart;
+--CREATE DATABASE IF NOT EXISTS jobs_mart;
 
 USE jobs_mart;
 
@@ -49,6 +49,9 @@ WHERE role_id = 4;
 UPDATE staging.priority_roles
 SET priority_lvl = 1
 WHERE role_id IN (1, 2);
+
+DELETE FROM staging.priority_roles
+WHERE role_id = 5;
 
 SELECT *
 FROM staging.priority_roles;
