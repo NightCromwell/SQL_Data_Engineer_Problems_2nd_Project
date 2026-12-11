@@ -22,6 +22,10 @@ ON jpf.company_id = cd.company_id
 INNER JOIN jobs_mart.staging.priority_roles AS pr
 ON jpf.job_title_short = pr.role_name;
 
+/*
+ -- The Next are commented because we will intead be using a Merge statment to manage this batch
+
+ --BATCH V1
 --===============================================================================
 --Here we UPDATE the tgt table if nedded.
 UPDATE main.priority_jobs_snapshot AS tgt
@@ -68,6 +72,41 @@ WHERE NOT EXISTS (
 );
 
 --====================================================
+*/
+
+--BATCH V2 using MERGE INTO
+
+MERGE INTO main.priority_jobs_snapshot AS tgt
+USING src_tempt_priority_jobs AS src
+ON tgt.job_id = src.job_id
+
+WHEN MATCHED AND tgt.priority_lvl != src.priority_lvl THEN 
+    UPDATE SET 
+        priority_lvl = src.priority_lvl,
+        dwh_updated_at = src.dwh_updated_at
+        
+WHEN NOT MATCHED THEN
+    INSERT (
+        job_id,
+        job_title_short,
+        company_name,
+        job_posted_date,
+        salary_year_avg,
+        priority_lvl,
+        dwh_updated_at
+    )
+    VALUES (
+        src.job_id,
+        src.job_title_short,
+        src.company_name,
+        src.job_posted_date,
+        src.salary_year_avg,
+        src.priority_lvl,
+        src.dwh_updated_at
+    )
+
+WHEN NOT MATCHED BY SOURCE THEN DELETE;
+
 --Quetyng results
 SELECT 
     job_title_short,
