@@ -37,7 +37,7 @@ course_build.sql
 .cursorrules
 
 # My local Database
-jobs_mart
+/jobs_mart
 
 # The backups of the drawio
 *.bkp
