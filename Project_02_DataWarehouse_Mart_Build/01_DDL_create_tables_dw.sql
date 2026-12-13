@@ -1,1 +1,0 @@
--- In this script we will be creating tables with a star schema for the dw.
