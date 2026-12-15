@@ -3,10 +3,10 @@
     -- In this script we will create the tables with a star schema for the dw.
 
     --to run this script by itself in duckdb use:
-        .read Project_02_DataWarehouse_Mart_Build\bronze_l\02_DDL_bronze_create_tables_dw.sql
+        .read bronze_l/02_DDL_bronze_create_tables_dw.sql
 */
 
-USE job_postings_warehouse;
+USE project2_dw_marts;
 
 DROP TABLE IF EXISTS bronze.company_info;
 DROP TABLE IF EXISTS bronze.skills1_info;
@@ -46,14 +46,19 @@ CREATE OR REPLACE TABLE bronze.postsof_jobs (
     salary_hour_avg       DOUBLE,
 );
 
-CREATE OR REPLACE TABLE bronze.skills1_info (
+CREATE OR REPLACE TABLE bronze.skills_job_dim (
     skill_id  INT,
     job_id INT
 );
 
+--This is to verify that the tables were created
+SELECT 
+    table_name
+FROM information_schema.tables
+LIMIT 10;
 /*
     -- to show the tables use:
-        SHOW TABLES;
+        SHOW TABLES; -- this in duckdb
 
     -- also you can query to verify if colums are correct
 */

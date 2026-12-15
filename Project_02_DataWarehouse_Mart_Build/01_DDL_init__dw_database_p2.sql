@@ -15,22 +15,19 @@
 -- USE master; --in case we use other data
 
 ------------------------------------------------
---Deleting and creating database dw and schemas
-USE data_jobs; --this one is just for me
-
-DROP DATABASE IF EXISTS job_postings_warehouse;
-
-CREATE DATABASE IF NOT EXISTS job_postings_warehouse;
-
-USE job_postings_warehouse;
+--Init Schemas
 
 DROP SCHEMA IF EXISTS bronze;
-DROP SCHEMA IF EXISTS silver;
 DROP SCHEMA IF EXISTS gold;
 
 CREATE SCHEMA IF NOT EXISTS bronze;
-CREATE SCHEMA IF NOT EXISTS silver;
 CREATE SCHEMA IF NOT EXISTS gold;
+
+SELECT   
+     catalog_name,
+     schema_name
+FROM information_schema.schemata
+WHERE catalog_name = 'project2_dw_marts';
 ---------------------------------------------------------------------------------
 /* 
      --to know if the database is created use:
@@ -40,4 +37,5 @@ CREATE SCHEMA IF NOT EXISTS gold;
                catalog_name,
                schema_name
           FROM information_schema.schemata
-          WHERE catalog_name = 'job_postings_warehouse';
+          WHERE catalog_name = 'project2_dw_marts';
+*/
