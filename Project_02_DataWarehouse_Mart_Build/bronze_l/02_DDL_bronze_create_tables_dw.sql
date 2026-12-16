@@ -43,7 +43,7 @@ CREATE OR REPLACE TABLE bronze.postsof_jobs (
     job_country           NVARCHAR(30),
     salary_rate           NVARCHAR(30),
     salary_year_avg       DOUBLE,
-    salary_hour_avg       DOUBLE,
+    salary_hour_avg       DOUBLE
 );
 
 CREATE OR REPLACE TABLE bronze.skills_job_dim (
