@@ -11,17 +11,17 @@ USE project2_dw_marts;
 
 ---------------------------------------------------------
 --Dropping the gold layer tables
+SELECT 'Droping gold.skills_job_bridge' AS dw_status;
+DROP TABLE IF EXISTS gold.skills_job_bridge;
+
+SELECT 'Droping gold.job_postings_fact' AS dw_status;
+DROP TABLE IF EXISTS gold.job_postings_fact;
+
 SELECT 'Droping gold.company_dim' AS dw_status;
 DROP TABLE IF EXISTS gold.company_dim;
 
 SELECT 'Droping gold.skills_dim' AS dw_status;
 DROP TABLE IF EXISTS gold.skills_dim;
-
-SELECT 'Droping gold.job_postings_fact' AS dw_status;
-DROP TABLE IF EXISTS gold.job_postings_fact;
-
-SELECT 'Droping gold.skills_job_bridge' AS dw_status;
-DROP TABLE IF EXISTS gold.skills_job_bridge;
 ------------------------------------------------------------
 
 --creating the gold layer tables

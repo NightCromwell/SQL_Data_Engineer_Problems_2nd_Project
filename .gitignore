@@ -39,6 +39,7 @@ course_build.sql
 # My local Database
 /jobs_martç
 project2_dw_marts
+*.wal
 
 # The backups of the drawio
 *.bkp

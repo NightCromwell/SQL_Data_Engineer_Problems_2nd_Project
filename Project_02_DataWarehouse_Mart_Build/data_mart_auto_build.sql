@@ -1,0 +1,20 @@
+-- This script puporse is to run automatically the datamart evety time neeeded
+-- for better result use at LB_SQL_Data_Engineer_Projects
+
+-- WARINIGN use with responsibilitie, because it can cause an infinite loop 
+-- to use this script use : .read Project_02_DataWarehouse_Mart_Build\data_mart_auto_build.sql
+
+-- STEP1: create the bronze tables
+.read Project_02_DataWarehouse_Mart_Build/bronze_l/02_DDL_bronze_create_tables_dw.sql
+
+
+-- STEP2: insert data into the bronze tables
+.read Project_02_DataWarehouse_Mart_Build/bronze_l/03_DDL_insert_data_dw.sql
+
+
+-- STEP3: create the gold tables
+.read Project_02_DataWarehouse_Mart_Build/gold_layer/04_DDL_create_gold_tables.sql
+
+
+--STEP4: insert data into the gold layer
+.read  Project_02_DataWarehouse_Mart_Build/gold_layer/05_DDL_gold_insert_usable_data.sql
