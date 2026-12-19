@@ -20,5 +20,6 @@
 -- STEP4: insert data into the gold layer
 .read  Project_02_DataWarehouse_Mart_Build/gold_layer/05_DDL_gold_insert_usable_data.sql
 
+
 -- STEP5: here is the auto creating of the flat_mart of job_postings
 .read Project_02_DataWarehouse_Mart_Build/06_DDL_Create_flat_mart.sql
