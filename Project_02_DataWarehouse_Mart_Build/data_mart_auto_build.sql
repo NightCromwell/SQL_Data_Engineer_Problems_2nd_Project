@@ -8,18 +8,17 @@
 -- STEP1: create the bronze tables
 .read Project_02_DataWarehouse_Mart_Build/bronze_l/02_DDL_bronze_create_tables_dw.sql
 
-
 -- STEP2: insert data into the bronze tables
 .read Project_02_DataWarehouse_Mart_Build/bronze_l/03_DDL_insert_data_dw.sql
-
 
 -- STEP3: create the gold tables
 .read Project_02_DataWarehouse_Mart_Build/gold_layer/04_DDL_create_gold_tables.sql
 
-
 -- STEP4: insert data into the gold layer
 .read  Project_02_DataWarehouse_Mart_Build/gold_layer/05_DDL_gold_insert_usable_data.sql
 
-
 -- STEP5: here is the auto creating of the flat_mart of job_postings
 .read Project_02_DataWarehouse_Mart_Build/06_DDL_Create_flat_mart.sql
+
+--STEP6: for the skill mart that we use
+.read Project_02_DataWarehouse_Mart_Build/07_DDL_create_skills_mart.sql
