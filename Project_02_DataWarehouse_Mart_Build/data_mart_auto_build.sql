@@ -22,3 +22,9 @@
 
 --STEP6: for the skill mart that we use
 .read Project_02_DataWarehouse_Mart_Build/07_DDL_create_skills_mart.sql
+
+--STEP7: init priority mart snapshot
+.read Project_02_DataWarehouse_Mart_Build/08_DDL_create_priority_mart.sql
+
+--STEP8: merging and updating priority mart snapshot
+.read Project_02_DataWarehouse_Mart_Build/09_DDL_update_priority_mart.sql
