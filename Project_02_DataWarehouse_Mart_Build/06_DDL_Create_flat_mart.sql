@@ -5,7 +5,8 @@
         Project_02_DataWarehouse_Mart_Build/06_DDL_Create_flat_mart.sql
 */
 
-USE project2_dw_marts;
+-- USE project2_dw_marts; --local
+USE md_dw_marts; -- in md
 
 SELECT '---Dropping schema flat_mart---' AS dw_status; 
 DROP SCHEMA IF EXISTS flat_mart CASCADE;

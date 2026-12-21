@@ -6,7 +6,8 @@
         .read bronze_l/02_DDL_bronze_create_tables_dw.sql
 */
 
-USE project2_dw_marts;
+-- USE project2_dw_marts; --local
+USE md_dw_marts; -- in md
 
 DROP TABLE IF EXISTS bronze.company_info;
 DROP TABLE IF EXISTS bronze.skills1_info;

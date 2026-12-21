@@ -17,6 +17,9 @@
 ------------------------------------------------
 --Init Schemas
 
+-- USE project2_dw_marts; --local
+USE md_dw_marts; -- in md
+
 DROP SCHEMA IF EXISTS bronze;
 DROP SCHEMA IF EXISTS gold;
 

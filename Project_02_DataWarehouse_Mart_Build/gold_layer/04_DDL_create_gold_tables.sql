@@ -7,7 +7,8 @@
         .read gold_layer/04_DDL_create_gold_tables.sql
 */
 
-USE project2_dw_marts;
+-- USE project2_dw_marts; --local
+USE md_dw_marts; -- in md
 
 ---------------------------------------------------------
 --Dropping the gold layer tables

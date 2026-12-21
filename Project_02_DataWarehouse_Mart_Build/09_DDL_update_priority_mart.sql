@@ -5,7 +5,7 @@
     -- to run this use:
         .read Project_02_DataWarehouse_Mart_Build/09_DDL_update_priority_mart.sql
 */
-
+USE md_dw_marts; -- in md
 SELECT '---Updating Data Engineer priority to 1---' AS dw_status;
 UPDATE priority_mart.priority_roles
 SET priority_lvl = 1

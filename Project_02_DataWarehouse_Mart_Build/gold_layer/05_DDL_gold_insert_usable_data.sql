@@ -9,7 +9,8 @@
         .read  gold_layer/05_DDL_gold_insert_usable_data.sql
 
 */
-USE project2_dw_marts;
+-- USE project2_dw_marts; --local
+USE md_dw_marts; -- in md
 
 --Truncating tables before load
 SELECT '-------truncating company_dim------' AS dw_status;

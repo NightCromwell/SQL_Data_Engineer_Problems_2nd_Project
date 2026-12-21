@@ -5,7 +5,8 @@
     -- to run this script use:
         .read Project_02_DataWarehouse_Mart_Build/08_DDL_create_priority_mart.sql
 */
-USE project2_dw_marts;
+-- USE project2_dw_marts; -- in case we use local
+USE md_dw_marts; -- in md
 
 SELECT '---Dropping schema priority_mart---' AS dw_status; 
 DROP SCHEMA IF EXISTS priority_mart CASCADE;

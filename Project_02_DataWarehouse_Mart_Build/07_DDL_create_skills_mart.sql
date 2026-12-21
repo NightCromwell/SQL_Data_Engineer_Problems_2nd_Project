@@ -6,7 +6,8 @@
         .read Project_02_DataWarehouse_Mart_Build/07_DDL_create_skills_mart.sql
 */
 
-USE project2_dw_marts;
+-- USE project2_dw_marts; -- local
+USE md_dw_marts; -- in md
 
 SELECT '---Dropping schema skills_mart---' AS dw_status; 
 DROP SCHEMA IF EXISTS skills_mart CASCADE;
