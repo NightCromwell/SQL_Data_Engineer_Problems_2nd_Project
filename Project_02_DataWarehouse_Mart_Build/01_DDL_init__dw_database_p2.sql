@@ -20,8 +20,8 @@
 -- USE project2_dw_marts; --local
 USE md_dw_marts; -- in md
 
-DROP SCHEMA IF EXISTS bronze;
-DROP SCHEMA IF EXISTS gold;
+DROP SCHEMA IF EXISTS bronze CASCADE;
+DROP SCHEMA IF EXISTS gold CASCADE;
 
 CREATE SCHEMA IF NOT EXISTS bronze;
 CREATE SCHEMA IF NOT EXISTS gold;

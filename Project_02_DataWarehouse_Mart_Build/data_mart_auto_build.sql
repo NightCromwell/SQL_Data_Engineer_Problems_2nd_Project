@@ -31,3 +31,6 @@
 
 --STEP9: merging and updating priority mart snapshot
 .read Project_02_DataWarehouse_Mart_Build/09_DDL_update_priority_mart.sql
+
+--STEP10: creating the company mart
+.read Project_02_DataWarehouse_Mart_Build/10_DDL_company_mart.sql
